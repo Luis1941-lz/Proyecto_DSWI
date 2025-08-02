@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Proyecto_DSW</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Proyecto_DSW.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/index.css" asp-append-version="true"/>
+</head>
+<body>
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-book"></i>
+                    <h1>InKaBox</h1>
+                </div>
+
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div>
+                    <span id="user-name-display"></span>
+                    <button id="logout-btn" style="display: none;">Cerrar sesión</button>
+                </div>
+
+                <div class="nav-container" id="nav-container">
+                    <ul class="nav-links">
+                        <li><a href="#" class="active">Inicio</a></li>
+                        <li><a href="#libros">Libros</a></li>
+                        <li><a href="#suscripcion">Suscripción</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="nav-icons">
+                    <div class="cart-icon-container">
+                        <i class="fas fa-shopping-cart" id="cart-icon"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                    <i id="user-icon" class="fa fa-user"></i>
+
+
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Biblioteca Premium</h3>
+                    <p>Tu destino para descubrir, comprar y disfrutar de libros de calidad. Ofrecemos tanto ediciones físicas como acceso digital a nuestra amplia colección.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#libros">Libros</a></li>
+                        <li><a href="#suscripcion">Suscripción</a></li>
+                        <li><a href="#">Novedades</a></li>
+                        <li><a href="#">Autores</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Ficción</a></li>
+                        <li><a href="#">No Ficción</a></li>
+                        <li><a href="#">Ciencia</a></li>
+                        <li><a href="#">Tecnología</a></li>
+                        <li><a href="#">Autoayuda</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> San Borja 123, Lima</li>
+                        <li><i class="fas fa-phone"></i> +51 912 345 678</li>
+                        <li><i class="fas fa-envelope"></i> InKaBox@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2025 InKaBox. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

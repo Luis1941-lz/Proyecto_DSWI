@@ -1,0 +1,703 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<link rel="stylesheet" href="~/css/index.css" asp-append-version="true" />
+<!-- Hero Section -->
+<main>
+<section class="hero">
+    <div class="container hero-content">
+        <h2>Descubre un mundo de conocimiento</h2>
+        <p>Explora nuestra colección de más de 10,000 libros en diferentes géneros. Compra libros físicos o suscríbete para acceso ilimitado a nuestra biblioteca digital.</p>
+        <div class="hero-buttons">
+            <a href="#libros" class="btn">Explorar Libros</a>
+            <a href="#suscripcion" class="btn btn-outline">Ver Suscripción</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- Books Section -->
+<section id="libros" class="container">
+    <div class="section-title">
+        <h2>Libros Destacados</h2>
+    </div>
+
+    <div class="books-grid">
+        <!-- Book 1 -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Cien años de soledad">
+                <div class="book-badge">Nuevo</div>
+            </div>
+            <div class="book-info">
+                <h3>Cien años de soledad</h3>
+                <br>
+                <div class="author">Gabriel García Márquez</div>
+                <div class="price">S/24.99</div>
+
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="1" data-title="Cien años de soledad" data-price="24.99" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Cien años de soledad">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Don Quijote de la Mancha">
+                <div class="book-badge">Popular</div>
+            </div>
+            <div class="book-info">
+                <h3>Don Quijote de la Mancha</h3>
+                <div class="author">Miguel de Cervantes</div>
+                <div class="price">S/21.50</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="2" data-title="Don Quijote de la Mancha" data-price="21.50" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Don Quijote de la Mancha">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="1984">
+                <div class="book-badge">Oferta</div>
+            </div>
+            <div class="book-info">
+                <h3>1984</h3>
+                <br>
+                <div class="author">George Orwell</div>
+                <div class="price">S/18.75</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="3" data-title="1984" data-price="18.75" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="1984">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="El Principito">
+                <div class="book-badge">Nuevo</div>
+            </div>
+            <div class="book-info">
+                <h3>El Principito</h3>
+                <br>
+                <div class="author">Antoine de Saint-Exupéry</div>
+                <div class="price">S/16.25</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="4" data-title="El Principito" data-price="16.25" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="El Principito">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alas de ónix - Rebecca Yarros -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Alas de ónix">
+                <div class="book-badge">Saga</div>
+            </div>
+            <div class="book-info">
+                <h3>Alas de ónix</h3>
+                <div class="author">Rebecca Yarros</div>
+                <div class="price">S/22.90</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="2" data-title="Alas de ónix" data-price="22.90" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Alas de ónix">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Victorian Psycho - Virginia Feito -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Victorian Psycho">
+                <div class="book-badge">Thriller</div>
+            </div>
+            <div class="book-info">
+                <h3>Victorian Psycho</h3>
+                <div class="author">Virginia Feito</div>
+                <div class="price">S/19.95</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="3" data-title="Victorian Psycho" data-price="19.95" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Victorian Psycho">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Escenas de una infancia - Jon Fosse -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Escenas de una infancia">
+                <div class="book-badge">Nobel</div>
+            </div>
+            <div class="book-info">
+                <h3>Escenas de una infancia</h3>
+                <div class="author">Jon Fosse</div>
+                <div class="price">S/18.50</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="4" data-title="Escenas de una infancia" data-price="18.50" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Escenas de una infancia">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tierra de empusas - Olga Tokarczuk -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Tierra de empusas">
+                <div class="book-badge">Literatura</div>
+            </div>
+            <div class="book-info">
+                <h3>Tierra de empusas</h3>
+                <div class="author">Olga Tokarczuk</div>
+                <div class="price">S/21.75</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="5" data-title="Tierra de empusas" data-price="21.75" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Tierra de empusas">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Parabere - Andrea Cabrera -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Parabere">
+                <div class="book-badge">Gastronomía</div>
+            </div>
+            <div class="book-info">
+                <h3>Parabere</h3>
+                <br>
+                <div class="author">Andrea Cabrera</div>
+                <div class="price">S/26.40</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="6" data-title="Parabere" data-price="26.40" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Parabere">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- El plan maestro - Javier Sierra -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="El plan maestro">
+                <div class="book-badge">Misterio</div>
+            </div>
+            <div class="book-info">
+                <h3>El plan maestro</h3>
+                <br>
+                <div class="author">Javier Sierra</div>
+                <div class="price">S/23.99</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="7" data-title="El plan maestro" data-price="23.99" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="El plan maestro">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mi nombre es Emilia del Valle - Isabel Allende -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Mi nombre es Emilia del Valle">
+                <div class="book-badge">Bestseller</div>
+            </div>
+            <div class="book-info">
+                <h3>Mi nombre es Emilia del Valle</h3>
+                <div class="author">Isabel Allende</div>
+                <div class="price">S/20.25</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="8" data-title="Mi nombre es Emilia del Valle" data-price="20.25" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Mi nombre es Emilia del Valle">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Galeana: Artesanía y diseño - Varios -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Galeana">
+                <div class="book-badge">Arte</div>
+            </div>
+            <div class="book-info">
+                <h3>Galeana: Artesanía y diseño</h3>
+                <div class="author">Varios autores</div>
+                <div class="price">S/34.99</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="9" data-title="Galeana: Artesanía y diseño" data-price="34.99" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Galeana: Artesanía y diseño">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Queer - William S. Burroughs -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Queer">
+                <div class="book-badge">Reedición</div>
+            </div>
+            <div class="book-info">
+                <h3>Queer</h3>
+                <br>
+                <div class="author">William S. Burroughs</div>
+                <div class="price">S/16.80</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="10" data-title="Queer" data-price="16.80" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Queer">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- El Aleph - Jorge Luis Borges -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="El Aleph">
+                <div class="book-badge">Clásico</div>
+            </div>
+            <div class="book-info">
+                <h3>El Aleph</h3>
+                <br>
+                <div class="author">Jorge Luis Borges</div>
+                <div class="price">S/18.90</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="11" data-title="El Aleph" data-price="18.90" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="El Aleph">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Crónica de una muerte anunciada - Gabriel García Márquez -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Crónica de una muerte anunciada">
+                <div class="book-badge">Recomendado</div>
+            </div>
+            <div class="book-info">
+                <h3>Crónica de una muerte anunciada</h3>
+                <div class="author">Gabriel García Márquez</div>
+                <div class="price">S/21.50</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="12" data-title="Crónica de una muerte anunciada" data-price="21.50" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Crónica de una muerte anunciada">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rayuela - Julio Cortázar -->
+        <div class="book-card">
+            <div class="book-img">
+                <img src="" alt="Rayuela">
+                <div class="book-badge">Imprescindible</div>
+            </div>
+            <div class="book-info">
+                <h3>Rayuela</h3>
+                <br>
+                <div class="author">Julio Cortázar</div>
+                <div class="price">S/25.00</div>
+                <div class="book-actions">
+                    <button class="action-btn btn-cart" data-id="13" data-title="Rayuela" data-price="25.00" data-img="">
+                        <i class="fas fa-cart-plus"></i> Añadir
+                    </button>
+                    <button class="action-btn btn-download" data-title="Rayuela">
+                        <i class="fas fa-download"></i> PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Subscription Section -->
+<section id="suscripcion" class="subscription">
+    <div class="container">
+        <h2>Suscripción Premium</h2>
+        <p>Accede a nuestra biblioteca completa de libros digitales con una suscripción mensual. Lee en cualquier dispositivo y descarga tus libros favoritos en PDF.</p>
+        <a href="#" class="btn" id="subscribe-btn">Suscríbete Ahora</a>
+
+        <div class="benefits">
+            <div class="benefit">
+                <i class="fas fa-book-open"></i>
+                <h3>Acceso Ilimitado</h3>
+                <p>Más de 10,000 libros en todos los géneros</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-download"></i>
+                <h3>Descargas PDF</h3>
+                <p>Descarga cualquier libro para leer offline</p>
+            </div>
+
+            <div class="benefit">
+                <i class="fas fa-sync-alt"></i>
+                <h3>Sin Compromiso</h3>
+                <p>Cancela tu suscripción en cualquier momento</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="contacto">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Biblioteca Premium</h3>
+                <p>Tu destino para descubrir, comprar y disfrutar de libros de calidad. Ofrecemos tanto ediciones físicas como acceso digital a nuestra amplia colección.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#libros">Libros</a></li>
+                    <li><a href="#suscripcion">Suscripción</a></li>
+                    <li><a href="#">Novedades</a></li>
+                    <li><a href="#">Autores</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Categorías</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Ficción</a></li>
+                    <li><a href="#">No Ficción</a></li>
+                    <li><a href="#">Ciencia</a></li>
+                    <li><a href="#">Tecnología</a></li>
+                    <li><a href="#">Autoayuda</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i> San Borja 123, Lima</li>
+                    <li><i class="fas fa-phone"></i> +51 912 345 678</li>
+                    <li><i class="fas fa-envelope"></i> InKaBox@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 InKaBox. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Cart Modal -->
+<div id="cart-modal" class="modal">
+    <div class="cart-modal-content">
+        <div class="cart-modal-header">
+            <h3>Tu Carrito de Compras</h3>
+
+        </div>
+        <div class="cart-modal-body">
+            <div class="cart-items">
+                <!-- Cart items will be added here dynamically -->
+            </div>
+
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+
+            <div class="cart-actions">
+                <button class="btn btn-outline" id="continue-shopping">Seguir Comprando</button>
+                <button class="btn" id="checkout-btn">Proceder al Pago</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Payment Modal -->
+<div id="payment-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Completa tu Compra</h3>
+
+        </div>
+        <div class="modal-body">
+            <form id="payment-form">
+                <div class="form-group">
+                    <label for="name">Nombre Completo</label>
+                    <input type="text" id="name" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Dirección</label>
+                    <input type="text" id="address" class="form-control" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">Ciudad</label>
+                        <input type="text" id="city" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="zip">Código Postal</label>
+                        <input type="text" id="zip" class="form-control" required>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid #eee;">Información de Pago</h3>
+
+                <div class="form-group">
+                    <label for="card-number">Número de Tarjeta</label>
+                    <input type="text" id="card-number" class="form-control" placeholder="1234 5678 9012 3456" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry">Fecha de Expiración</label>
+                        <input type="text" id="expiry" class="form-control" placeholder="MM/AA" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" class="form-control" placeholder="123" required>
+                    </div>
+                </div>
+
+                <div class="cart-total">
+                    <span>Total a Pagar:</span>
+                    <span id="payment-total">$0.00</span>
+                </div>
+
+                <div class="form-group" style="margin-top: 2rem;">
+                    <button type="submit" class="btn" style="width: 100%;">Pagar Ahora</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Subscription Modal -->
+<div id="subscription-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Suscríbete a Biblioteca Premium</h3>
+
+        </div>
+        <div class="modal-body">
+            <div class="subscription-plans">
+                <div class="plan-card">
+                    <h3>Básico</h3>
+                    <div class="plan-price">S/9.99 <span>/mes</span></div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Acceso a 5,000+ libros</li>
+                        <li><i class="fas fa-check"></i> Lectura online ilimitada</li>
+                        <li><i class="fas fa-check"></i> 5 descargas PDF/mes</li>
+                        <li><i class="fas fa-check"></i> Soporte estándar</li>
+                    </ul>
+                    <br>
+
+                    <button class="btn" data-plan="basico">Seleccionar</button>
+                </div>
+
+                <div class="plan-card popular">
+                    <div class="popular-tag">POPULAR</div>
+                    <h3>Premium</h3>
+                    <div class="plan-price">S/14.99 <span>/mes</span></div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Acceso completo (10,000+ libros)</li>
+                        <li><i class="fas fa-check"></i> Lectura online ilimitada</li>
+                        <li><i class="fas fa-check"></i> Descargas PDF ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Soporte prioritario</li>
+                        <li><i class="fas fa-check"></i> Acceso anticipado a nuevos lanzamientos</li>
+                    </ul>
+                    <button class="btn" data-plan="premium">Seleccionar</button>
+                </div>
+
+                <div class="plan-card">
+                    <h3>Anual</h3>
+                    <div class="plan-price">S/149.99 <span>/año</span></div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Todos los beneficios Premium</li>
+                        <li><i class="fas fa-check"></i> Ahorra 2 meses</li>
+                        <li><i class="fas fa-check"></i> 1 libro físico gratis al año</li>
+                        <li><i class="fas fa-check"></i> Invitaciones a eventos exclusivos</li>
+                    </ul>
+                    <br>
+                    <button class="btn" data-plan="anual">Seleccionar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Login Modal -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Iniciar Sesión</h3>
+        </div>
+        <div class="modal-body">
+            <div class="login-container">
+                <div class="login-header">
+                    <h2>Bienvenido a InKaBox</h2>
+                    <p>Ingresa tus credenciales para acceder a tu cuenta</p>
+                </div>
+
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="remember-forgot">
+                        <div class="remember">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Recordar sesión</label>
+                        </div>
+                        <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">Iniciar Sesión</button>
+                </form>
+
+                <div class="social-login">
+                    <p>O inicia sesión con</p>
+                    <div class="social-buttons">
+                        <a href="#" class="social-btn google">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="#" class="social-btn facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="signup-link">
+                    ¿No tienes cuenta? <a href="#" id="open-register">Regístrate aquí</a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Register Modal -->
+<div id="register-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Crear Cuenta</h3>
+        </div>
+        <div class="modal-body">
+            <div class="login-container">
+                <div class="login-header">
+                    <h2>Únete a InKaBox</h2>
+                    <p>Crea tu cuenta para acceder a contenido premium</p>
+                </div>
+
+                <form class="register-form">
+                    <div class="form-group">
+                        <label for="register-name">Nombre Completo</label>
+                        <input type="text" id="register-name" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-email">Correo Electrónico</label>
+                        <input type="email" id="register-email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="register-password">Contraseña</label>
+                        <input type="password" id="register-password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" class="login-btn">Registrarse</button>
+                </form>
+
+                <div class="signup-link">
+                    ¿Ya tienes una cuenta? <a href="#" id="open-login">Inicia sesión</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="~/js/index.js"></script>
+    <script src="~/js/login.js"></script>
+</main>
